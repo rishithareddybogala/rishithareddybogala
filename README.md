@@ -14,7 +14,7 @@
   🤖 Interested in Artificial Intelligence, Agentic AI and Cybersecurity<br/>
   💻 Building projects using Python, Machine Learning and RAG<br/>
   🌱 Currently exploring LangGraph, FastAPI and Multi-Agent Systems<br/>
-  🔍 Interested in developing practical solutions to real-world problems
+  🔍 Interested in developing practical solutions to real-world problems.
 </p>
 
 ---
